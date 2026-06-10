@@ -1,0 +1,16 @@
+ONN Light Controller - v4.0.0
+Repository root:
+  G:\Windows Repository\ONN-Light\v4.0.0
+
+Folders:
+  Source   - Core PS1 scripts and text docs (from C:\ONN-Light)
+  Installer- WiX project and build files (from C:\ONN-Light\Installer)
+  Release  - Shipping MSI(s), manually copied here (e.g. ONN-Light-Setup.msi)
+
+Build notes:
+  - MSI is self-signed with CN=McGann Systems Engineering
+  - CAB is embedded (no external cab1.cab required)
+  - Installer targets C:\ONN-Light and creates 3 desktop shortcuts
+  - Scripts auto-detect ONN light COM port and fail cleanly if not present
+
+Snapshot created:  2025-12-03 22:16:11

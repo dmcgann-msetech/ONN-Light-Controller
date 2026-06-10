@@ -1,0 +1,79 @@
+ONN_Light – End User License Agreement (EULA)
+Version 1.0
+Copyright © McGann Systems Engineering
+
+1. Ownership and Intellectual Property
+--------------------------------------
+ONN_Light (“the Software”) is the exclusive intellectual property of Darren McGann,
+operating under McGann Systems Engineering. All source code, scripts, documentation,
+and related materials included in this package remain the sole property of the author.
+
+No rights are transferred to the end user beyond those explicitly defined in this Agreement.
+
+2. License Grant
+----------------
+McGann Systems Engineering grants the end user a non-exclusive, non-transferable,
+revocable license to install and operate ONN_Light for internal use only.
+
+This license:
+- Does not permit redistribution
+- Does not permit modification
+- Does not permit commercial use
+- Does not permit inclusion in any third-party product or service
+
+unless explicit written authorization is provided by McGann Systems Engineering.
+
+3. Usage Restrictions
+---------------------
+The end user agrees that they will not:
+- Copy, reproduce, or redistribute the Software
+- Modify, decompile, or reverse engineer any part of the Software
+- Sell, sublicense, or distribute the Software
+- Use the Software in any unauthorized or unlawful context
+- Claim ownership, authorship, or authorship rights over the Software
+
+All usage is contingent upon written approval from McGann Systems Engineering.
+
+4. Disclaimer of Warranty
+--------------------------
+The Software is provided “AS IS”, without warranties of any kind—express or implied—
+including but not limited to fitness for a particular purpose, reliability, accuracy,
+or error-free operation.
+
+The author makes no guarantees regarding performance or suitability in any operational
+environment.
+
+5. Limitation of Liability
+--------------------------
+In no event will McGann Systems Engineering or its owner, employees, or affiliates
+be liable for loss of data, interruption of business, hardware damage, or indirect,
+incidental, or consequential damages resulting from the installation or use of the
+Software.
+
+Use is entirely at the end user’s risk.
+
+6. Support and Updates
+----------------------
+McGann Systems Engineering may, at its discretion, provide updates, enhancements,
+bug fixes, or support. Such services are not guaranteed and may be discontinued
+at any time without notice.
+
+7. Termination
+--------------
+This license is automatically terminated if:
+- The user violates any part of this Agreement
+- Unauthorized redistribution or modification occurs
+- Written authorization is revoked
+
+Upon termination, the user must delete all copies of the Software and cease usage
+immediately.
+
+8. Consent and Acceptance
+-------------------------
+By installing, accessing, or using ONN_Light:
+- You acknowledge that you have read this Agreement
+- You agree to be bound by all terms and conditions
+- You affirm that you have authorization from McGann Systems Engineering to use this Software
+
+If you do not agree with any part of this Agreement, you must not use, install,
+or distribute the Software.

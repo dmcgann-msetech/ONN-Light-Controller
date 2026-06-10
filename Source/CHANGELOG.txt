@@ -1,0 +1,35 @@
+-------------------------------------
+CHANGELOG – ONN_Light Utility
+-------------------------------------
+
+Version 4.0.0  (Current Release)
+-------------------------------------
+• Full rewrite of the three operational scripts
+• Removed corrupted code segments ("...") from legacy versions
+• Implemented universal COM-port broadcasting logic
+• Added Setup-ONN-Light installer with:
+    - EULA acceptance window
+    - Automated installation to C:\ONN-Light
+    - Automatic desktop shortcut creation
+• Rebuilt README and formal USERAGREEMENT
+• Clean packaging for redistribution
+• Improved error handling and user-facing messages
+• Marked as the official, stable generation
+
+Version 3.x (Internal)
+-------------------------------------
+• Attempted USB-SERIAL auto-detection
+• Contained corrupted lines due to previous edits
+• Scripts became unreliable on Windows systems
+• No installer; manual deployment required
+
+Version 2.x (Internal)
+-------------------------------------
+• Introduced multi-mode command frames
+• Expanded functions but still required COM hardcoding
+
+Version 1.0 (Original Prototype)
+-------------------------------------
+• Basic manual COM-port script
+• Only supported solid red mode
+• No packaging, no licensing, no installer
